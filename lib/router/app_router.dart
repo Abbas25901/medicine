@@ -8,6 +8,7 @@ import '../pages/dashboard_page.dart';
 import '../pages/add_medication_page.dart';
 import '../pages/medication_schedule__page.dart';
 import '../pages/medications_screen.dart';
+import '../pages/intake_logs_page.dart';
 import '../pages/sigup_page.dart';
 import '../pages/profile_page.dart';
 
@@ -134,12 +135,17 @@ final GoRouter appRouter = GoRouter(
 
         GoRoute(
           path: '/schedule',
-          builder: (context, state) => const MedicationScreen(),
+          builder: (context, state) => const MedicationSchedulePage(),
         ),
 
         GoRoute(
           path: '/medications',
           builder: (context, state) => const MedicationScreen(),
+        ),
+
+        GoRoute(
+          path: '/intake-logs',
+          builder: (context, state) => const IntakeLogsPage(),
         ),
 
         GoRoute(
